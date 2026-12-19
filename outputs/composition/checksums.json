@@ -1,0 +1,12 @@
+{
+  "data/raw/techport_projects_batch1.csv": "904795730b4dd9df8a5d7e804729835ef852c646dae85fe85e66aab79e983d90",
+  "outputs/composition/allocations.csv": "1ad8a5c5ea9f9dea8d4476d9dbebf6f3e58372c513cab88a79590ad1eed0f6a2",
+  "outputs/composition/blocked_draws.csv": "94ea095e11983bfeb5a83d27dd46ba785af6e7119d969fcf00cf1770b1e5f403",
+  "outputs/composition/blocked_summary.csv": "26e8a1040a8183e641b34b7807461fb3c228ea7e92df3ea2f3c3072f62bae805",
+  "outputs/composition/deletion.csv": "c76d15269672edc31ff55c9c563bfea66addfa9eeb8fa960ffa331c9fc07ff5d",
+  "outputs/composition/deletion_folds.csv": "b1e14f96e55120affded4c750ff8731fe375f852382599b3c1311adeaacbd777",
+  "outputs/composition/folds.csv": "037d82fd6e9ba3423b83a944939c5e97991a3d9d1d3f58237915dfd6ae9567fb",
+  "outputs/composition/strata.csv": "de2f227dfca611b47e64157837f383b94a2595340e0e69974c75acf83e61d686",
+  "outputs/composition/summary.csv": "5a33de5e27f686620a167d4fb1861159db7c5ce9d014c375b7059e243ae29612",
+  "outputs/composition/weights.csv": "b83969c09c5dbcb53b7e07eb8e989bb264b3f56a28180afdbd9c8dfef5cc3a69"
+}

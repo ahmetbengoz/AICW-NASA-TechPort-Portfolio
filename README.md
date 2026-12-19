@@ -1,11 +1,45 @@
-# Auditing learned criterion weights in technology portfolio screening
+# Programme mix and project selection in learned multicriteria shortlists
+
+This repository supports a retrospective study of technology project screening
+with a **fixed NASA TechPort extract**, not a prospective NASA funding model.
+The composition audit uses the same 196 eligible projects for three endpoints.
+
+## Run the composition audit
+
+Use Python 3.12 and the packages pinned in `requirements.txt`, from the project root:
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/reproduce_composition.py --workers 3
+```
+
+This command fits the models, calculates and decomposes shortlist lift, performs
+999 restricted permutations with refitting, drops each programme with refitting,
+creates three figures and runs the scientific tests. It takes several minutes.
+For methods, file definitions and interpretation see [COMPOSITION.md](COMPOSITION.md).
+A separate replication of the **earlier** v3 analysis is described below.
+
+**Key result.** At nominal 20% capacity, random test cohorts show mean attainment
+lift 0.1176 for direct forest prediction. Under a candidate-reference decomposition,
+0.1037 comes from programme composition and 0.0139 from within-programme selection.
+Under proportional slots, a different allocation, lift is 0.0258. On unseen programmes
+the pooled lift is −0.0574. These are associations in the extract, not causal effects.
+
+**Citation.** Cite this analysis by its exact Git commit in addition to the v3.0.1
+archive for the frozen input. DOI [10.5281/zenodo.23668280](https://doi.org/10.5281/zenodo.23668280)
+identifies that earlier archive only. The older article, captions and seven figures
+are retained for provenance. They do not describe the new results.
+
+---
+
+## Previous study: auditing learned criterion weights in technology portfolio screening
 
 Reproducibility materials for an empirical audit of the conversion from
 predictive feature importance to multi-criteria project scores. Version 3.0.0
 separates predictive signal, importance stability and independent shortlist
 outcomes. It does not propose a new AI or MCDM algorithm.
 
-## Main finding
+## Earlier v3 findings
 
 The frozen NASA TechPort batch contains 299 released records, 201 completed
 complete-case projects and 196 projects with positive planned gain for the
@@ -44,7 +78,7 @@ Reference metadata can be independently refreshed with
 The legacy descriptive component alone is `python scripts/run_analysis.py`.
 It does **not** reproduce the independent shortlist results by itself.
 
-## Two evidential layers
+## Two evidential layers in v3
 
 1. **Descriptive comparison:** Elastic Net, Random Forest, Extra Trees and
    histogram gradient boosting share five repeats of five-fold CV. Held-out
@@ -60,7 +94,7 @@ the nested training-only rarity feature are deliberately distinguished. The
 strict date split does not establish that training projects were completed or
 their fields frozen at a historical decision date.
 
-## Outputs
+## Earlier v3 outputs
 
 | Location | Contents |
 | --- | --- |
@@ -73,7 +107,7 @@ their fields frozen at a historical decision date.
 | `outputs/complete_results.zip` | Generated archive of every CSV, including unversioned detailed predictions |
 | `figures/` | Seven SVG figure sources and regenerated opaque 600-DPI PNGs |
 | `tests/` | Scientific and software invariants |
-| `manuscript/final_blinded_manuscript.md` | Current curated article source; filename retained for compatibility |
+| `manuscript/final_blinded_manuscript.md` | Earlier v3 article source; filename retained for compatibility |
 | `manuscript/reference_audit.json` | Verified DOI metadata, including corrected author lists |
 
 Large detailed predictions, split memberships and raster figures are generated
@@ -82,7 +116,7 @@ scientific results and SVG sources are versioned. Private submission letters
 and author-contact files are excluded from the separate manuscript replication
 package.
 
-## Interpretation boundaries
+## Interpretation boundaries for v3
 
 - Importance is predictive reliance, not preference, signed effect or causal importance.
 - Shortlist lift is an observed proxy-outcome diagnostic, not welfare, financial return or the effect of funding a project.
@@ -91,7 +125,7 @@ package.
 - Fixed-universe MARCOS ordering is weighted-additive ordering; agreement with another partly additive rule is not independent validation.
 - The code strictly rejects truncated PNGs and writes complete opaque images atomically; it never silently pads missing rows.
 
-## Archival versions
+## Archival versions of earlier work
 
 Patch version **3.0.1** is archived on Zenodo:
 [10.5281/zenodo.23668280](https://doi.org/10.5281/zenodo.23668280).

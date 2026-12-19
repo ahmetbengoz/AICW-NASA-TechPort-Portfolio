@@ -1,0 +1,45 @@
+omitted,rule,lift,mix,within,proportional
+Advanced Air Vehicles Program,additive,0.00719422,0.00916181,-0.00196759,-0.01512191
+Advanced Air Vehicles Program,forest,0.08844422,0.09627987,-0.00783565,0.01822897
+Advanced Component Technology Program,additive,-0.04391617,-0.01296379,-0.03095238,-0.00322649
+Advanced Component Technology Program,forest,0.13340525,0.14553819,-0.01213294,-0.00442047
+Advanced Information Systems Technology,additive,0.02254206,0.00455264,0.01798942,0.07099114
+Advanced Information Systems Technology,forest,0.15539920,0.14996931,0.00542989,0.04915921
+Center Independent Research & Development: GSFC IRAD,additive,-0.11292603,-0.09149746,-0.02142857,-0.00553321
+Center Independent Research & Development: GSFC IRAD,forest,0.14897873,0.13068508,0.01829365,0.03320719
+Center Independent Research & Development: KSC IRAD,additive,-0.03325787,-0.01879028,-0.01446759,0.00246817
+Center Independent Research & Development: KSC IRAD,forest,0.12299213,0.11051528,0.01247685,0.04026946
+Center Innovation Fund: GRC CIF,additive,-0.05856152,-0.04096892,-0.01759259,0.00236696
+Center Innovation Fund: GRC CIF,forest,0.09768848,0.10187830,-0.00418981,0.02737764
+Center Innovation Fund: JSC CIF,additive,-0.03356152,-0.01909392,-0.01446759,0.00236696
+Center Innovation Fund: JSC CIF,forest,0.09768848,0.10187830,-0.00418981,0.04016824
+Center Innovation Fund: MSFC CIF,additive,-0.08324663,-0.05836237,-0.02488426,0.00227699
+Center Innovation Fund: MSFC CIF,forest,0.11050337,0.10236680,0.00813657,0.02821930
+Center Innovation Fund: SSC CIF,additive,-0.05623763,-0.05427004,-0.00196759,0.01588113
+Center Innovation Fund: SSC CIF,forest,0.08751237,0.08993135,-0.00241898,0.03911831
+Development and Advancement of Lunar Instrumentation,additive,-0.04408659,-0.04107733,-0.00300926,0.04501319
+Development and Advancement of Lunar Instrumentation,forest,0.07466341,0.08736017,-0.01269676,0.04209146
+Early Career Initiative,additive,-0.05726822,-0.03863396,-0.01863426,0.00356849
+Early Career Initiative,forest,0.08648178,0.10296326,-0.01648148,0.00753779
+Earth Science,additive,0.00766479,0.00598654,0.00167824,0.03254374
+Earth Science,forest,0.15141479,0.12655367,0.02486111,0.02948587
+Flight Opportunities,additive,-0.03759885,-0.02833959,-0.00925926,0.00258063
+Flight Opportunities,forest,0.09365115,0.10110485,-0.00745370,-0.00737449
+Heliophysics Technology and Instrument Development for Science,additive,-0.01352103,-0.00738677,-0.00613426,0.00246817
+Heliophysics Technology and Instrument Development for Science,forest,0.14272897,0.12515953,0.01756944,0.02552587
+Hot Operating Temperature Technology,additive,-0.03850978,-0.02300052,-0.01550926,-0.01310762
+Hot Operating Temperature Technology,forest,0.10524022,0.10815688,-0.00291667,0.01955263
+In-space Validation of Earth Science Technologies,additive,-0.03060876,-0.01509950,-0.01550926,0.01268076
+In-space Validation of Earth Science Technologies,forest,0.12064124,0.11418291,0.00645833,0.04183056
+Instrument Incubator,additive,0.01148760,0.02921247,-0.01772487,-0.01828451
+Instrument Incubator,forest,0.12720189,0.11560136,0.01160053,0.02418860
+Planetary Instrument Concepts for the Advancement of Solar System Observations,additive,-0.01704657,-0.01162990,-0.00541667,0.02934694
+Planetary Instrument Concepts for the Advancement of Solar System Observations,forest,0.03920343,0.03870575,0.00049769,-0.01539925
+"Prizes, Challenges, and Crowdsourcing",additive,-0.08426624,-0.06533437,-0.01893188,-0.01819044
+"Prizes, Challenges, and Crowdsourcing",forest,0.13001947,0.10770135,0.02231812,0.04432152
+Small Business Innovation Research/Small Business Tech Transfer,additive,-0.04922908,-0.03177538,-0.01745370,0.01871964
+Small Business Innovation Research/Small Business Tech Transfer,forest,0.11535425,0.10912740,0.00622685,0.03962045
+Space Technology Research Grants,additive,-0.00015126,0.00792744,-0.00807870,0.02387033
+Space Technology Research Grants,forest,0.07693207,0.07452467,0.00240741,0.04164193
+Technology Demonstration Missions,additive,-0.01328326,-0.01473828,0.00145503,0.00120007
+Technology Demonstration Missions,forest,0.09296674,0.09894227,-0.00597553,0.01456545

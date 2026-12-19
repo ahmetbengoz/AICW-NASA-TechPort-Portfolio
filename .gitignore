@@ -239,3 +239,11 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .DS_Store
+
+# Regenerated composition audit details and publication graphics
+outputs/composition/allocations.csv
+outputs/composition/weights.csv
+outputs/composition/folds.csv
+outputs/composition/deletion_folds.csv
+outputs/composition/blocked_draws.csv
+figures/composition/

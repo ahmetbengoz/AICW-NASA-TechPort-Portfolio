@@ -1,13 +1,17 @@
 # Reproducibility and forensic audit
 
+## Composition audit
+
+See [COMPOSITION.md](COMPOSITION.md). Run `python scripts/reproduce_composition.py` from the repository root. The following sections describe earlier analyses.
+
 ## Version 3 entry point
 
-Run `python scripts/reproduce_all.py` for the current article. This invokes both
+Run `python scripts/reproduce_all.py` for the v3 article. This invokes both
 the descriptive component and the nested extension, runs tests and creates
 `outputs/revision_manifest.json` and `outputs/complete_results.zip`.
 
 The v2 entry point and audit below are preserved for provenance, but
-`run_analysis.py` alone does not reproduce the v3 shortlist evidence. Current
+`run_analysis.py` alone does not reproduce the v3 shortlist evidence. Version 3
 article source and reference metadata are in `manuscript/`. The curated
 manuscript is not automatically rewritten when numerical outputs are regenerated.
 

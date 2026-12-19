@@ -1,5 +1,9 @@
 # Changelog
 
+## Programme composition audit — 2026-12-19
+
+Added the common cohort, within/mix decomposition, proportional allocation, grouped and completion-separated windows, restricted shuffles and programme deletion checks. The earlier analytical methods and data are unchanged. Exclude new tables from the v3 manifest and CSV bundle.
+
 ## v3.0.0 - independent shortlist and structural-baseline audit
 
 - Reframed the contribution as a retrospective empirical audit, not a new weighting algorithm.

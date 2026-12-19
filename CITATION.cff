@@ -1,11 +1,8 @@
 cff-version: 1.2.0
-message: "If you use these materials, cite version 3.0.1 using DOI 10.5281/zenodo.23668280."
-title: "Auditing learned criterion weights in technology portfolio screening"
+message: "For the composition analysis cite the exact Git commit. The input archive is v3.0.1, DOI 10.5281/zenodo.23668280."
+title: "Programme mix and project selection in learned multicriteria shortlists"
 type: software
-version: 3.0.1
-date-released: 2026-10-26
-doi: "10.5281/zenodo.23668280"
-url: "https://doi.org/10.5281/zenodo.23668280"
+url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"

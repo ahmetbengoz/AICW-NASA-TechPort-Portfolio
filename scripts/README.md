@@ -1,5 +1,7 @@
 # Analysis script
 
+Use `python scripts/reproduce_composition.py` for the programme composition analysis. See [the audit notes](../COMPOSITION.md). The instructions below concern v3 only.
+
 `reproduce_all.py` is the complete v3 executable workflow.
 
 From the repository root:
