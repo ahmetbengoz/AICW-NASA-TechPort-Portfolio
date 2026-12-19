@@ -1,5 +1,9 @@
 # Changelog
 
+## Review-slot transfer audit (19 December 2026)
+
+See [MOBILITY.md](MOBILITY.md) for the new entry point, archived second input, correction budgets, policy and tie checks. Earlier studies are retained below.
+
 ## Programme composition audit — 2026-12-19
 
 Added the common cohort, within/mix decomposition, proportional allocation, grouped and completion-separated windows, restricted shuffles and programme deletion checks. The earlier analytical methods and data are unchanged. Exclude new tables from the v3 manifest and CSV bundle.

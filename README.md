@@ -1,4 +1,22 @@
-# Programme mix and project selection in learned multicriteria shortlists
+# How many review slots must change programmes to match a project shortlist?
+
+This repository audits the minimum number of review places that must move
+between programmes for a shortlist to match a reference. It separates
+hindsight feasibility from the performance of a score-only selection rule.
+
+**[Reproduce the transfer audit](MOBILITY.md)** — Python 3.12, pinned inputs,
+executable instructions, exact tie ranges, independent optimisation checks
+and [results](analysis/mobility). The public NPEX snapshot is linked at its
+exact source revision and is not included in this repository.
+
+The case uses 196 completed projects and a separate, non-overlapping set
+of 6,131 TechPort records tested by start year. Both are retrospective.
+Under a one-record stress test, a two-percentage-point tolerance and a
+transfer cap of ceil(5% of review slots), the score-only rule meets the
+target in nine of nine years with all programmes but only two after
+omitting SBIR/STTR and refitting. This is not a forecast of NASA decisions.
+
+## Earlier study: Programme mix and project selection in learned multicriteria shortlists
 
 This repository supports a retrospective study of technology project screening
 with a **fixed NASA TechPort extract**, not a prospective NASA funding model.

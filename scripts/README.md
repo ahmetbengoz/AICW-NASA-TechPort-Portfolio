@@ -1,5 +1,9 @@
 # Analysis script
 
+## Review-slot transfer audit (19 December 2026)
+
+See [MOBILITY.md](../MOBILITY.md) for the new entry point, archived second input, correction budgets, policy and tie checks. Earlier studies are retained below.
+
 Use `python scripts/reproduce_composition.py` for the programme composition analysis. See [the audit notes](../COMPOSITION.md). The instructions below concern v3 only.
 
 `reproduce_all.py` is the complete v3 executable workflow.

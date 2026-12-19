@@ -1,5 +1,9 @@
 # Reproducibility and forensic audit
 
+## Review-slot transfer audit (19 December 2026)
+
+See [MOBILITY.md](MOBILITY.md) for the new entry point, archived second input, correction budgets, policy and tie checks. Earlier studies are retained below.
+
 ## Composition audit
 
 See [COMPOSITION.md](COMPOSITION.md). Run `python scripts/reproduce_composition.py` from the repository root. The following sections describe earlier analyses.

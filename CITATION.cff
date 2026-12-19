@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "For the composition analysis cite the exact Git commit. The input archive is v3.0.1, DOI 10.5281/zenodo.23668280."
-title: "Programme mix and project selection in learned multicriteria shortlists"
+message: "For the review-slot analysis cite the exact Git commit. The input archive is v3.0.1, DOI 10.5281/zenodo.23668280."
+title: "How many review slots must change programmes to match a project shortlist?"
 type: software
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
@@ -16,7 +16,8 @@ keywords:
   - multi-criteria decision-making
   - permutation importance
   - technology portfolio
-  - leakage audit
+  - robust selection
+  - discrete resource allocation
   - nested validation
   - shortlist evaluation
   - NASA TechPort

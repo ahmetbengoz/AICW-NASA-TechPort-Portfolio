@@ -1,0 +1,10 @@
+filter,n
+source rows,16619
+unique IDs only,16603
+no ID or normalised title in original,16300
+"positive duration, end by 2024",15620
+complete TRLs,11308
+positive estimated gain,10882
+"current within [start,end]",10873
+complete metadata,10851
+earliest eligible record for each title,9378

@@ -247,3 +247,8 @@ outputs/composition/folds.csv
 outputs/composition/deletion_folds.csv
 outputs/composition/blocked_draws.csv
 figures/composition/
+
+# Generated inputs and graphics from the transfer study
+local_mobility/
+figures/mobility/
+output_techport_scraped.json.zip
