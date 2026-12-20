@@ -1,5 +1,11 @@
 # Changelog
 
+## Quota audit (20 December 2026)
+
+- Add a split-ballot experiment using four Warsaw editions, constrained and unconstrained comparators, validation bounds, historical policies and data checks.
+- Reassess the TechPort controls, reference advantage and record- and programme-level stresses.
+- Add aggregate results, reproducible figures and independent numerical tests. Earlier archives are retained.
+
 ## Review-slot transfer audit (19 December 2026)
 
 See [MOBILITY.md](MOBILITY.md) for the new entry point, archived second input, correction budgets, policy and tie checks. Earlier studies are retained below.

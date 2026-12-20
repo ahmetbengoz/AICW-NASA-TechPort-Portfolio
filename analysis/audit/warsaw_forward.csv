@@ -1,0 +1,4 @@
+year,buffer,fixed,buffer_fail,fixed_fail,certified,cert_fail,naive,naive_fail
+2021,35.71,61,0,0,35.41,0,25.71,0.22
+2022,41.09,56,0,0,43,0,32.09,0.39
+2023,35.53,52,0,0,39.64,0,26.53,0.43

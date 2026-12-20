@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "For the review-slot analysis cite the exact Git commit. The input archive is v3.0.1, DOI 10.5281/zenodo.23668280."
-title: "How many review slots must change programmes to match a project shortlist?"
+message: "For the two-case audit cite the exact Git commit. DOI 10.5281/zenodo.23668280 covers earlier materials only."
+title: "How many review slots should move? Auditing project shortlists under group quotas"
 type: software
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
@@ -21,3 +21,5 @@ keywords:
   - nested validation
   - shortlist evaluation
   - NASA TechPort
+  - participatory budgeting
+  - sampling without replacement

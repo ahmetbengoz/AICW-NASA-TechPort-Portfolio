@@ -1,4 +1,20 @@
-# How many review slots must change programmes to match a project shortlist?
+# How many review slots should move? Auditing project shortlists under group quotas
+
+How much flexibility is needed, and how much can be justified without looking
+at the evaluation sample? We study hypothetical review places, not funding
+decisions. An allocation limit, a poor ranking and insufficient evidence call
+for different responses.
+
+**[Reproduce the two-case audit](AUDIT.md)** | [Results](analysis/audit)
+
+- Warsaw: 72 district files, four editions, 5,210 proposed projects and
+  391,381 approval ballots. The rules use a pilot sample and a validation
+  sample. The remaining ballots evaluate the lists. Draws reuse ballots.
+- TechPort: nine start cohorts, 6,131 records. A retrospective stress test
+  asks whether the reference was meaningfully better in the first place.
+  The original 299-row input DOI is not the DOI of this expanded analysis.
+
+## Earlier study: transfer limits and disputed outcomes
 
 This repository audits the minimum number of review places that must move
 between programmes for a shortlist to match a reference. It separates
