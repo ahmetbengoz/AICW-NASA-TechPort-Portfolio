@@ -1,0 +1,87 @@
+city,edition,cap_pct,verdict,truth,n
+lodz,2020,5,exclude,impossible,100
+lodz,2022,5,exclude,impossible,100
+warszawa,2020,5,exclude,impossible,100
+warszawa,2021,5,exclude,impossible,100
+warszawa,2022,5,exclude,impossible,100
+warszawa,2023,5,exclude,impossible,100
+zabrze,2020,5,exclude,impossible,100
+zabrze,2021,5,exclude,impossible,100
+lodz,2020,10,exclude,impossible,99
+lodz,2020,10,open,impossible,1
+lodz,2022,10,exclude,impossible,98
+lodz,2022,10,open,impossible,2
+warszawa,2020,10,exclude,impossible,100
+warszawa,2021,10,open,path succeeds,46
+warszawa,2021,10,support,path succeeds,54
+warszawa,2022,10,exclude,another list only,13
+warszawa,2022,10,exclude,impossible,39
+warszawa,2022,10,open,another list only,26
+warszawa,2022,10,open,impossible,22
+warszawa,2023,10,exclude,another list only,12
+warszawa,2023,10,open,another list only,82
+warszawa,2023,10,open,path succeeds,6
+zabrze,2020,10,exclude,impossible,100
+zabrze,2021,10,exclude,impossible,100
+lodz,2020,15,exclude,another list only,5
+lodz,2020,15,open,another list only,63
+lodz,2020,15,open,path succeeds,31
+lodz,2020,15,support,path succeeds,1
+lodz,2022,15,open,another list only,57
+lodz,2022,15,open,path succeeds,42
+lodz,2022,15,support,path succeeds,1
+warszawa,2020,15,exclude,impossible,100
+warszawa,2021,15,support,path succeeds,100
+warszawa,2022,15,open,path succeeds,3
+warszawa,2022,15,support,path succeeds,97
+warszawa,2023,15,open,path succeeds,1
+warszawa,2023,15,support,path succeeds,99
+zabrze,2020,15,exclude,another list only,3
+zabrze,2020,15,exclude,impossible,87
+zabrze,2020,15,open,another list only,2
+zabrze,2020,15,open,impossible,8
+zabrze,2021,15,exclude,impossible,97
+zabrze,2021,15,open,impossible,3
+lodz,2020,20,open,another list only,3
+lodz,2020,20,open,path succeeds,35
+lodz,2020,20,support,path succeeds,62
+lodz,2022,20,open,path succeeds,9
+lodz,2022,20,support,path succeeds,91
+warszawa,2020,20,open,another list only,10
+warszawa,2020,20,open,path succeeds,81
+warszawa,2020,20,support,path succeeds,9
+warszawa,2021,20,support,path succeeds,100
+warszawa,2022,20,support,path succeeds,100
+warszawa,2023,20,support,path succeeds,100
+zabrze,2020,20,exclude,another list only,10
+zabrze,2020,20,exclude,impossible,36
+zabrze,2020,20,open,another list only,21
+zabrze,2020,20,open,impossible,33
+zabrze,2021,20,exclude,impossible,97
+zabrze,2021,20,open,impossible,3
+lodz,2020,25,open,path succeeds,1
+lodz,2020,25,support,path succeeds,99
+lodz,2022,25,support,path succeeds,100
+warszawa,2020,25,support,path succeeds,100
+warszawa,2021,25,support,path succeeds,100
+warszawa,2022,25,support,path succeeds,100
+warszawa,2023,25,support,path succeeds,100
+zabrze,2020,25,exclude,another list only,2
+zabrze,2020,25,open,another list only,43
+zabrze,2020,25,open,impossible,11
+zabrze,2020,25,open,path succeeds,43
+zabrze,2020,25,support,path succeeds,1
+zabrze,2021,25,open,another list only,40
+zabrze,2021,25,open,path succeeds,60
+lodz,2020,30,support,path succeeds,100
+lodz,2022,30,support,path succeeds,100
+warszawa,2020,30,support,path succeeds,100
+warszawa,2021,30,support,path succeeds,100
+warszawa,2022,30,support,path succeeds,100
+warszawa,2023,30,support,path succeeds,100
+zabrze,2020,30,open,another list only,17
+zabrze,2020,30,open,path succeeds,56
+zabrze,2020,30,support,path succeeds,27
+zabrze,2021,30,open,another list only,6
+zabrze,2021,30,open,path succeeds,83
+zabrze,2021,30,support,path succeeds,11

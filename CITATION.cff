@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "For the two-case audit cite the exact Git commit. DOI 10.5281/zenodo.23668280 covers earlier materials only."
-title: "How many review slots should move? Auditing project shortlists under group quotas"
+message: "For the three-city panel audit cite the exact Git commit. Earlier Zenodo records cover earlier materials."
+title: "When a project shortlist misses its target: Should a panel move more review slots?"
 type: software
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:

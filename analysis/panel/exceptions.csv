@@ -1,0 +1,2 @@
+city,edition,draw,k,B,H,P,J,C,ordered_J,ordered_C,D,gate_lower,gap0,band_low,band_high,shortfall,oracle,naive,plain,retain,support,exclude,open,pilot,validation,capacity,tol,floor,suffix,ordered_bad,cert_fail,bad_gate,false_exclusion
+warszawa,2023,59,238,24,33,40,36,56,41,52,72,0.02501325899,0.02709030662,0.009556084496,0.01660531103,0.01120065515,0.008797280924,37,47,0,0,1,0,10,30,20,0.005,0,40,1,0,0,0

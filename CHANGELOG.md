@@ -1,5 +1,12 @@
 # Changelog
 
+## Full-count panel audit
+
+- Study a hypothetical review stage with a fixed final tally in three cities.
+- Add ordered two-sided checks, planned second counts, historical baselines and a local repair audit.
+- Report aggregate data, an observed lower-bound error and an executable allocation ledger. See PANEL.md. Earlier experiments remain available.
+
+
 ## Quota audit (20 December 2026)
 
 - Add a split-ballot experiment using four Warsaw editions, constrained and unconstrained comparators, validation bounds, historical policies and data checks.

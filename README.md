@@ -1,4 +1,26 @@
-# How many review slots should move? Auditing project shortlists under group quotas
+# When a project shortlist misses its target: Should a panel move more review slots?
+
+[Reproduce the panel audit](PANEL.md) | [Tables and figure data](analysis/panel)
+
+Eight participatory budgeting editions from Warsaw, Łódź and Zabrze form a
+retrospective experiment with hypothetical review quotas. We evaluate a
+frozen ranking against full ballot totals using only a partial count to
+decide. We compare a fixed-tolerance check, simultaneous intervals,
+historical allowances and a second planned count. The outcome is mean
+local approval share, not actual funding or municipal welfare.
+
+At a cap of 10% of review places, falling short on the pilot ranking was
+not always a reason to increase the cap. Among 133 feasible misses, 107
+could be repaired at the same group counts in hindsight. The other 26
+required a different allocation. Updating the order from the partial count
+recovered 84 of the 107. These are replay counts, not independent elections.
+
+The new three-city experiment is in scripts/panel_*.py and
+scripts/plot_panel.py. The project keeps its original repository name to
+preserve existing references. Prior TechPort analyses below are separate;
+the previous Zenodo records do not cover the new analysis.
+
+## Previous comparison: Warsaw test complement and TechPort
 
 How much flexibility is needed, and how much can be justified without looking
 at the evaluation sample? We study hypothetical review places, not funding

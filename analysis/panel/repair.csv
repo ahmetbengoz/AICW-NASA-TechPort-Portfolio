@@ -1,0 +1,8 @@
+city,edition,verdict,repair,n
+warszawa,2022,exclude,different route,10
+warszawa,2022,exclude,same counts,3
+warszawa,2022,open,different route,14
+warszawa,2022,open,same counts,12
+warszawa,2023,exclude,different route,2
+warszawa,2023,exclude,same counts,10
+warszawa,2023,open,same counts,82
