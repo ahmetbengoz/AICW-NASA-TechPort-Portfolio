@@ -22,6 +22,7 @@ python scripts/panel_audit.py ../pabutools/tests/pabulib/All --workers 3
 python scripts/panel_ledger.py ../pabutools/tests/pabulib/All
 python scripts/panel_controls.py ../pabutools/tests/pabulib/All
 python scripts/panel_recheck.py ../pabutools/tests/pabulib/All
+python scripts/panel_timing.py ../pabutools/tests/pabulib/All
 python scripts/plot_panel.py
 python -m unittest discover -s tests
 ```
@@ -30,7 +31,7 @@ The previous composition workflow's folds check is conditional on its output
 being present. To include it, run `python scripts/audit_shortlists.py --workers 3`
 before the tests. The new source files use helpers from ballot_audit.py but
 do not run its separate analysis. To use split source directories, pass
---other OTHER to panel_audit.py and a second positional path to panel_controls.py and panel_recheck.py.
+--other OTHER to panel_audit.py and a second positional path to panel_controls.py, panel_recheck.py and panel_timing.py.
 The Warsaw files remain in the first directory. Keep local_mobility private.
 
 For each selected edition take every nonempty area suffix (excluding
@@ -155,3 +156,30 @@ Each main edition has 100 replays. The replays share the ballots.
 The figure script draws vector PDF and native EPS directly plus 600 dpi
 JPEGs. The repository name reflects the earlier TechPort study. The
 original Zenodo DOI does not identify this three-city analysis.
+
+## Timing and workload sensitivity
+
+Run panel_timing after the primary audit and recheck. Each setting uses
+all 800 draws at the 10% cap. The local list is frozen at ~40% in every
+case. With read_pct r and known_pct p, use the prefix through p as known
+and the increment from p to r as validation for the remainder. The exact
+prefix through x is floor(.1T)+floor((x-10)T/100) in each area. The pilot
+reference and all list memberships stay fixed. lists=1 tests this local
+list alone at .05. lists=3 uses .05/3 for its test as in recheck; only
+the local arm is evaluated in timing. Each plan is a separate one-look
+alternative. Do not select among them after seeing the results.
+The split with just five fresh percentage points is exploratory, chosen
+after observing the original results, not a recommended stopping rule.
+
+timing.csv gives sums per 100 draws: ok = local list passes on full tally;
+passes = supported by the upper check; wrong = supported but fails on
+full tally; rescue = ok among pilot-path misses with a feasible alternative;
+confirmed = rescue and passes; open = not supported. extra_read sums the
+nominal remaining percentage points for open cases under a hypothetical
+full-count fallback. Divide by the number of draws, then add read_pct
+for mean nominal read percentage, ignoring area rounding.
+workload.csv contains the 84 recovered cases for the original check;
+changes = incoming projects, local_swaps = minimum with full information,
+margin_pp = tolerance minus realised local loss in percentage points.
+To reproduce the rounding check, subset repair_draws.csv to local_swaps
+below zero and compare 100*local_loss to 1 after rounding to two decimals.
