@@ -4,6 +4,7 @@
 
 - Study a hypothetical review stage with a fixed final tally in three cities.
 - Add ordered two-sided checks, planned second counts, historical baselines and a local repair audit.
+- Evaluate local and broader updates at six transfer caps and check the new lists with fresh evidence.
 - Report aggregate data, an observed lower-bound error and an executable allocation ledger. See PANEL.md. Earlier experiments remain available.
 
 

@@ -13,7 +13,12 @@ At a cap of 10% of review places, falling short on the pilot ranking was
 not always a reason to increase the cap. Among 133 feasible misses, 107
 could be repaired at the same group counts in hindsight. The other 26
 required a different allocation. Updating the order from the partial count
-recovered 84 of the 107. These are replay counts, not independent elections.
+recovered 84 of the 107. All 133 occurred in Warsaw. In a separate check
+of three lists using a fresh count to about 80%, only two of those 84
+local recoveries had sufficient evidence for the target before the final
+tally. The broader update recovered 98 of 133, with eight confirmed.
+These are replay counts, not independent elections. The other cities
+exhibit feasible misses at different caps; see analysis/panel/recheck.csv.
 
 The new three-city experiment is in scripts/panel_*.py and
 scripts/plot_panel.py. The project keeps its original repository name to

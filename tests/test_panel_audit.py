@@ -7,9 +7,33 @@ import numpy as np
 from scipy.sparse import csr_matrix
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from panel_audit import ordered, decide, route_audit, ranked_path, freeze, split, radius
+from panel_recheck import recount, upper
 
 
 class PanelTests(unittest.TestCase):
+    def test_fresh_check_on_a_frozen_path(self):
+        rng = np.random.default_rng(59)
+        blocks = [csr_matrix((rng.random((183+i,8))<p).astype(int))
+                  for i,p in enumerate([.84,.22,.52])]
+        ids = np.arange(24)
+        g = np.repeat(np.arange(3),8)
+        q = np.array([3,3,3])
+        pilot,val,_,n,m,samples = split(blocks,46)
+        p,est,next_sample = recount(blocks,46)
+        np.testing.assert_array_equal(p,pilot)
+        sizes = np.array([x.shape[0] for x in blocks])[g]
+        np.testing.assert_allclose(est,((sizes-n[g])*pilot+n[g]*val)/sizes)
+        for (x,y),(known,fresh,T),source in zip(samples,next_sample,blocks):
+            np.testing.assert_equal(known.toarray(),np.vstack((x.toarray(),y.toarray())))
+            self.assertEqual(len(fresh.toarray()),7*T//10-3*T//10)
+        a,adds,drops,_,lv,mo = freeze(ids,g,q,pilot,val,n,m,samples,8,None)
+        frozen = [(x,y,z.shape[0]) for (x,y),z in zip(samples,blocks)]
+        for b,limit in enumerate(lv+radius(mo,.05/3)):
+            delta = np.zeros(len(ids))
+            delta[adds[b:]] = 1
+            delta[drops[b:]] = -1
+            self.assertAlmostEqual(upper(delta,frozen,9,8),limit)
+
     def test_fixed_population_contrast(self):
         for perm in it.permutations([-2.,0.,1.,3.,5.]):
             for m in (1,3,4):

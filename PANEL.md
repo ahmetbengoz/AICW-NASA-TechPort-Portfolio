@@ -21,6 +21,7 @@ git -C ../pabutools -c core.autocrlf=false checkout 654111ee2adc370573edb772f718
 python scripts/panel_audit.py ../pabutools/tests/pabulib/All --workers 3
 python scripts/panel_ledger.py ../pabutools/tests/pabulib/All
 python scripts/panel_controls.py ../pabutools/tests/pabulib/All
+python scripts/panel_recheck.py ../pabutools/tests/pabulib/All
 python scripts/plot_panel.py
 python -m unittest discover -s tests
 ```
@@ -29,7 +30,7 @@ The previous composition workflow's folds check is conditional on its output
 being present. To include it, run `python scripts/audit_shortlists.py --workers 3`
 before the tests. The new source files use helpers from ballot_audit.py but
 do not run its separate analysis. To use split source directories, pass
---other OTHER to panel_audit.py and a second positional path to panel_controls.py.
+--other OTHER to panel_audit.py and a second positional path to panel_controls.py and panel_recheck.py.
 The Warsaw files remain in the first directory. Keep local_mobility private.
 
 For each selected edition take every nonempty area suffix (excluding
@@ -115,6 +116,25 @@ Each main edition has 100 replays. The replays share the ballots.
   controls, rescues: only observed ballots are used to choose alternative
   lists. These alternatives are evaluated against the same fixed reference.
   They do not inherit guarantees from the original ranking.
+- recheck: totals per 100 draws per edition and cap, using the same orders
+  for all six caps. All three lists are fixed before the new check. The
+  original list at the cap (pilot), local update (local) and full update
+  subject to the cap (both) are formed as in controls. Keep the pilot
+  reference. For this alternative protocol only, treat the first 10% + 30%
+  as known; use the next floor(.7T)-floor(.3T) for fresh evidence. Apply
+  the one-sided upper formula above with u reset to the known sample size,
+  M, Q and pilot variance recomputed with that split and tail .05/3 for
+  each list. This covers the three comparisons at ONE fixed cap, not
+  adaptive cap choice, all cities or a joint test with the ordered search.
+  It checks only the relative loss, not the need to transfer.
+  miss counts H<=B<P. same, earlier and other partition miss by whether
+  perfect rearrangement can work at B, only at earlier path counts, or
+  requires off-path counts. Suffixes: ok passes at final tally, new counts
+  incoming projects relative to the pilot list at the cap (sum over 100
+  replays), loss is a newly failed list, rescue an actual success among
+  misses, support is fresh upper limit <=.01, wrong is false support,
+  confirmed is a supported rescue. either_confirmed is the union for both
+  updates, counting each replay once. Repeating across caps is descriptive.
 - history: previous editions in the same city only. For each draw use the
   start of the passing suffix minus naive, divided by k. Take the positive
   maximum over previous draws, multiply by current k, round up and add to
