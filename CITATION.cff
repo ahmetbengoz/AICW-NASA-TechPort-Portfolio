@@ -1,6 +1,8 @@
 cff-version: 1.2.0
-message: "For the three-city panel audit cite the exact Git commit. Earlier Zenodo records cover earlier materials."
+message: "For the three-city panel audit cite the archived v3.1.0 release."
 title: "When a project shortlist misses its target: Should a panel move more review slots?"
+version: "3.1.0"
+doi: 10.5281/zenodo.25519331
 type: software
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
