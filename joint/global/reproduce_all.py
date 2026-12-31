@@ -12,7 +12,7 @@ if __name__=='__main__':
  paths=sys.argv[2:];assert paths
  def run(*args):sp.run([sys.executable,*args],check=True)
  sp.run(['g++','-std=c++17','-O3','-fPIC','-shared','sweep.cpp','-o','sweep.so'],check=True)
- run('tests.py');run('oracle.py',*paths);run('stress.py');run('engine.py','smoke',*paths)
+ run('tests.py');run('cancellation_check.py');run('oracle.py',*paths);run('stress.py');run('engine.py','smoke',*paths)
  if mode=='full':
   run('reproduce.py',*paths)
   run('engine.py','archive',*paths)

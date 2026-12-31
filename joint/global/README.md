@@ -15,3 +15,7 @@ The full command includes smoke. Use an empty writable checkout; outputs are rep
 avoidable.py reprices frozen actions. A fraction q of N−M uninspected records after early approval is cancelled. The rest incur unit cost without reopening the decision. The zero column is the share needed to break even in mean replay-specific savings, not a universal threshold. It excludes setup and delay.
 
 [Proof and implementation notes](METHODS.md). reprice.py reruns all 600 recorded starts at known cancellation shares 0.1, 0.25 and 0.5 (unit access price); see reprice_summary.csv. It reoptimises candidate sample sizes and reranks the candidates. It does not exhaust the portfolio space. These are alternatives with separate decisions, not sequential attempts.
+
+## Reproducibility continuation
+
+The cancellation/premium transformation has an independent synthetic check: `python cancellation_check.py`. It runs in both smoke and full modes and writes cancellation_results.csv. The full manifest also hashes the input inventory and generated comparison summaries. The dedicated ORD workflow is separate from the legacy TechPort CI; its full-run artifact should include the raw replay ledger, certificate endpoints, repricing outputs and manifest. Do not cite the old TechPort CI status as validation of the new archive study.
