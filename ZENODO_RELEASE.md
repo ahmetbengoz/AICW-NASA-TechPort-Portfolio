@@ -1,15 +1,15 @@
 # Archival releases
 
-## Version 4.0.0 — prepared, not yet published
+## Version 4.0.0 — published 31 December 2026
 
-- Tag: `v4.0.0` (create only after the public replication companion is committed and its hash verified).
-- Title: Joint portfolio revision and statistical verification under group quotas and heterogeneous acquisition costs
+- Tag: [v4.0.0](https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio/releases/tag/v4.0.0).
+- Tagged commit: `5b0622af674035e2099766db56a631c2c2842ab6`.
+- Version DOI: [10.5281/zenodo.25838899](https://doi.org/10.5281/zenodo.25838899) (Zenodo GitHub integration reports Published).
+- Title: Joint portfolio revision and statistical verification under group quotas and heterogeneous acquisition costs.
 - Scientific source: `268b4bdb7854477fe7d078f6a4be523eebe8ea99`.
-- Public companion and SHA-256: see [release manifest](joint/global/RELEASE_V4.md).
-- Creators: Ahmet Bengöz and Cevriye Temel Gencer, as in CITATION.cff.
-- Use the newly minted version DOI after the release has been archived. Earlier DOIs are not identifiers for this scientific revision.
-- The Zenodo GitHub integration archives the tagged repository. Do not rely on extra GitHub release assets or time-limited Actions artifacts to preserve the scientific ledgers.
-- Do not publish the manuscript, private correspondence or the author-only submission package as release assets.
+- Creators in the tagged CITATION.cff: Ahmet Bengöz and Cevriye Temel Gencer.
+- Public companion at repository root: `ORD_Replication_v4.0.0.zip`, verified Git blob `6f82e7058f59dfb893e308fae495eb54b5adc64e`; see [release manifest](joint/global/RELEASE_V4.md).
+- This post-publication metadata update on main does not alter the tagged source tree or require a new release. Earlier DOIs identify earlier versions. The Zenodo file listing was not independently accessible at the time of this update.
 
 ## Version 3.0.1 patch release
 

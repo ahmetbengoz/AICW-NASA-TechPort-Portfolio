@@ -1,6 +1,6 @@
 # Changelog
 
-## v4.0.0 — Joint portfolio revision and heterogeneous verification (prepared)
+## v4.0.0 — Joint portfolio revision and heterogeneous verification (published 31 December 2026)
 
 - Integrate heterogeneous acquisition premiums, setup charges and cancellation authority.
 - Add exact four-class/profile and joint-state Pareto solvers; independently check 960 heterogeneous objectives and 216 joint recursion comparisons.
@@ -8,7 +8,7 @@
 - Evaluate eight matched factorial policy configurations and strong economic baselines on pinned Pabulib inputs.
 - Preserve 23,520 policy replay rows and 1,680 full-space certificates; direct and adaptive dual bounds tighten 1,228 prior upper bounds and close 538 gaps.
 - Preserve independent checks, scripts, historical ledgers, public source provenance and hash manifests in the public replication companion.
-- Report unresolved global gaps, modest shortcut improvements and absence of prospective deployment. No DOI until archival publication.
+- Report unresolved global gaps, modest shortcut improvements and absence of prospective deployment. Version DOI: [10.5281/zenodo.25838899](https://doi.org/10.5281/zenodo.25838899).
 
 ## Full-count panel audit
 

@@ -3,6 +3,8 @@ message: "Cite the version-specific archived release and identify the analysis u
 title: "Joint portfolio revision and statistical verification under group quotas and heterogeneous acquisition costs"
 type: software
 version: "4.0.0"
+doi: "10.5281/zenodo.25838899"
+date-released: "2026-12-31"
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
   - family-names: "Bengöz"
