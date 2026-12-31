@@ -1,4 +1,12 @@
-# When a project shortlist misses its target: Should a panel move more review slots?
+# Choosing a project shortlist and its verification sample
+
+[Joint design: code, data instructions and checks](joint/README.md) · [Policy comparison](joint/policies.csv) · [Transfer limits](joint/limits.csv) · [Edition results](joint/editions.csv)
+
+A retrospective replay of 180 local ballot files. The model selects a shortlist and district sample sizes together, with full completion if verification fails. Costs are illustrative. This is a simulated secondary review, not an official vote count. The joint experiment is **not** included in v3.1.0.
+
+## Earlier panel study
+
+### When a project shortlist misses its target: Should a panel move more review slots?
 
 [Reproduce the panel audit](PANEL.md) | [Tables and figure data](analysis/panel)
 
