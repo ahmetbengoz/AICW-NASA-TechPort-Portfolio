@@ -31,15 +31,15 @@ jobs:
           sha256sum hetero_synthetic.csv joint_dp_results.csv dual_oracle.csv refine_oracle.csv > INDEPENDENT_SHA256SUMS
       - name: Preserve executable source snapshot
         run: |
-          mkdir source-snapshot
-          git archive HEAD joint .github/workflows | tar -xf - -C source-snapshot
-          (cd source-snapshot && find . -type f -print0 | sort -z | xargs -0 sha256sum > SOURCE_SHA256SUMS)
+          git archive --format=zip --output=ORD_SOURCE.zip HEAD joint .github/workflows
+          sha256sum ORD_SOURCE.zip > SOURCE_SHA256SUMS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ord-independent-${{ github.sha }}
           path: |
-            source-snapshot/
+            ORD_SOURCE.zip
+            SOURCE_SHA256SUMS
             joint/global/supplied/hetero_synthetic.csv
             joint/global/supplied/joint_dp_results.csv
             joint/global/supplied/dual_oracle.csv
