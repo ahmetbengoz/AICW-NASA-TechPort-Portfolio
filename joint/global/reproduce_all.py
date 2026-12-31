@@ -16,5 +16,5 @@ if __name__=='__main__':
  if mode=='full':
   run('reproduce.py',*paths)
   run('engine.py','archive',*paths)
-  run('report.py');run('certify.py',*paths);run('tighten.py',*paths)
+  run('report.py');run('avoidable.py');run('certify.py',*paths);run('tighten.py',*paths)
   run('tables.py')
