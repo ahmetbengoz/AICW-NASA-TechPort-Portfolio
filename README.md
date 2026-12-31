@@ -1,8 +1,12 @@
-# Choosing a project shortlist and its verification sample
+# Choosing a project shortlist and its verification sample under district quotas
 
 [Joint design: code, data instructions and checks](joint/README.md) · [Policy comparison](joint/policies.csv) · [Transfer limits](joint/limits.csv) · [Edition results](joint/editions.csv)
 
 A retrospective replay of 180 local ballot files. The model selects a shortlist and district sample sizes together, with full completion if verification fails. Costs are illustrative. This is a simulated secondary review, not an official vote count. The joint experiment is **not** included in v3.1.0.
+
+[Archived starts and refined allocation](joint/Extension.md) · [Matched controls, screening and boundary checks](joint/Audit.md) · [Matched results](joint/contrasts.csv)
+
+Report the version of the experiment: the margin comparison is not an estimate of the advantage over a cost-aware approximation. See the matched experiment for that comparison.
 
 ## Earlier panel study
 
