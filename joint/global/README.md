@@ -13,3 +13,5 @@ The full command includes smoke. Use an empty writable checkout; outputs are rep
 - Reproduction may differ in runtime, solver tie choices, library rounding or system details. Scientific hashes drop timings and memory, use nine significant digits, and include the ledger ordering. Smoke is a small functional test, not an archive reproduction.
 
 avoidable.py reprices frozen actions. A fraction q of N−M uninspected records after early approval is cancelled. The rest incur unit cost without reopening the decision. The zero column is the share needed to break even in mean replay-specific savings, not a universal threshold. It excludes setup and delay.
+
+[Proof and implementation notes](METHODS.md). reprice.py reruns all 600 recorded starts at known cancellation shares 0.1, 0.25 and 0.5 (unit access price); see reprice_summary.csv. It reoptimises candidate sample sizes and reranks the candidates. It does not exhaust the portfolio space. These are alternatives with separate decisions, not sequential attempts.
