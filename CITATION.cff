@@ -1,8 +1,6 @@
 cff-version: 1.2.0
-message: "For the three-city panel audit cite the archived v3.1.0 release."
-title: "When a project shortlist misses its target: Should a panel move more review slots?"
-version: "3.1.0"
-doi: 10.5281/zenodo.25519331
+message: "Cite the exact revision of the joint verification study used in your analysis."
+title: "Choosing a project shortlist and its verification sample under district quotas"
 type: software
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
@@ -15,13 +13,9 @@ authors:
 repository-code: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 license: MIT
 keywords:
-  - multi-criteria decision-making
-  - permutation importance
-  - technology portfolio
-  - robust selection
-  - discrete resource allocation
-  - nested validation
-  - shortlist evaluation
-  - NASA TechPort
+  - project selection
+  - resource allocation
+  - stratified sampling
+  - information acquisition
   - participatory budgeting
   - sampling without replacement
