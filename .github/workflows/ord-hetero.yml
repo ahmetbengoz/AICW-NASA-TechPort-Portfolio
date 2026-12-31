@@ -1,0 +1,43 @@
+name: ORD heterogeneous acquisition
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ord-hetero.yml']
+permissions:
+  contents: read
+jobs:
+  hetero:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r joint/versions.txt threadpoolctl==3.6.0
+      - run: |
+          git clone --filter=blob:none --no-checkout https://github.com/COMSOC-Community/pabutools.git pabutools
+          git -C pabutools -c core.autocrlf=false checkout 654111ee2adc370573edb772f718e1c5ac87cfe1 -- tests/pabulib/All
+      - name: Run raw-data replan
+        working-directory: joint/global
+        run: |
+          mkdir -p legacy
+          cp ../*.py legacy/
+          g++ -std=c++17 -O3 -fPIC -shared sweep.cpp -o sweep.so
+          g++ -std=c++17 -O3 -fPIC -shared hetero_sweep.cpp -o hetero.so
+          python hetero_archive.py smoke ../../pabutools/tests/pabulib/All
+          python hetero_archive.py full ../../pabutools/tests/pabulib/All
+          sha256sum hetero_*.csv inputs.json > HETERO_SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ord-hetero-${{ github.sha }}
+          path: |
+            joint/global/hetero_*.csv
+            joint/global/inputs.json
+            joint/global/HETERO_SHA256SUMS
