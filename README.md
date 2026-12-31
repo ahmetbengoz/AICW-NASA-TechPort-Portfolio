@@ -1,4 +1,4 @@
-# Choosing a project shortlist and its verification sample under district quotas
+# Cost-aware portfolio revision and statistical verification under group quotas
 
 [Joint design: code, data instructions and checks](joint/README.md) · [Policy comparison](joint/policies.csv) · [Transfer limits](joint/limits.csv) · [Edition results](joint/editions.csv)
 
@@ -7,6 +7,8 @@ A retrospective replay of 180 local ballot files. The model selects a shortlist 
 [Archived starts and refined allocation](joint/Extension.md) · [Matched controls, screening and boundary checks](joint/Audit.md) · [Matched results](joint/contrasts.csv)
 
 Report the version of the experiment: the margin comparison is not an estimate of the advantage over a cost-aware approximation. See the matched experiment for that comparison.
+
+[Expanded search, global completion and calibration](joint/global/README.md) · [Policy results](joint/global/main.csv) · [Optimality gaps](joint/global/bounds.csv) · [Cancellable work](joint/global/avoidable.csv)
 
 ## Earlier panel study
 
