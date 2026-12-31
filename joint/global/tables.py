@@ -39,6 +39,6 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def stable(p):
  a=pd.read_csv(p)
  return hashlib.sha256(a.drop(columns=[k for k in a if k.endswith('_s') or k in ['rss','seconds','solver_seconds']],errors='ignore').to_csv(index=False,float_format='%.9g').encode()).hexdigest()
-files=[Path(k) for k in ['archive.csv','certificates.csv','tight.csv','stress.csv','exactEB.csv','oracle.csv','main.csv','pairs.csv','legacy/results.csv','legacy/extended.csv','legacy/bridge.csv','supplied/global_results.csv','supplied/restricted_reference_results.csv']]
+files=[Path(k) for k in ['archive.csv','repriced.csv','reprice_summary.csv','avoidable.csv','certificates.csv','tight.csv','stress.csv','exactEB.csv','oracle.csv','main.csv','pairs.csv','legacy/results.csv','legacy/extended.csv','legacy/bridge.csv','supplied/global_results.csv','supplied/restricted_reference_results.csv']]
 manifest=dict(analysis_revision=Path('REVISION').read_text().strip() if Path('REVISION').exists() else os.getenv('GIT_COMMIT','see checkout'),inputs=EXPECTED,python=platform.python_version(),platform=platform.platform(),numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,highs=_Highs().version(),cpu=next(l.strip() for l in open('/proc/cpuinfo') if 'model name' in l),workers=5,blas_threads=1,highs_threads='default',milp_limit=15,nodes_per_search=256,files={str(p):sha(p) for p in files},scientific={str(p):stable(p) for p in files})
 Path('RUN_MANIFEST.json').write_text(json.dumps(manifest,indent=2))
