@@ -1,0 +1,47 @@
+name: ORD independent checks and source snapshot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ord-independent.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r joint/versions.txt threadpoolctl==3.6.0
+      - working-directory: joint/global/supplied
+        env:
+          PYTHONPATH: ..
+        run: |
+          python heterogeneous.py
+          python joint_dp.py
+          python test_refine.py
+          python operational_evidence.py
+          sha256sum hetero_synthetic.csv joint_dp_results.csv dual_oracle.csv refine_oracle.csv > INDEPENDENT_SHA256SUMS
+      - name: Preserve executable source snapshot
+        run: |
+          mkdir source-snapshot
+          git archive HEAD joint .github/workflows | tar -xf - -C source-snapshot
+          (cd source-snapshot && find . -type f -print0 | sort -z | xargs -0 sha256sum > SOURCE_SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ord-independent-${{ github.sha }}
+          path: |
+            source-snapshot/
+            joint/global/supplied/hetero_synthetic.csv
+            joint/global/supplied/joint_dp_results.csv
+            joint/global/supplied/dual_oracle.csv
+            joint/global/supplied/refine_oracle.csv
+            joint/global/supplied/INDEPENDENT_SHA256SUMS
