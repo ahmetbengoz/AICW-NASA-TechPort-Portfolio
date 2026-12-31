@@ -1,5 +1,15 @@
 # Changelog
 
+## v4.0.0 — Joint portfolio revision and heterogeneous verification (prepared)
+
+- Integrate heterogeneous acquisition premiums, setup charges and cancellation authority.
+- Add exact four-class/profile and joint-state Pareto solvers; independently check 960 heterogeneous objectives and 216 joint recursion comparisons.
+- Reconcile original Rhode Island public manifest and retrieval records.
+- Evaluate eight matched factorial policy configurations and strong economic baselines on pinned Pabulib inputs.
+- Preserve 23,520 policy replay rows and 1,680 full-space certificates; direct and adaptive dual bounds tighten 1,228 prior upper bounds and close 538 gaps.
+- Preserve independent checks, scripts, historical ledgers, public source provenance and hash manifests in the public replication companion.
+- Report unresolved global gaps, modest shortcut improvements and absence of prospective deployment. No DOI until archival publication.
+
 ## Full-count panel audit
 
 - Study a hypothetical review stage with a fixed final tally in three cities.

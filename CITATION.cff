@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-message: "Cite the exact revision of the joint verification study used in your analysis."
-title: "Cost-aware portfolio revision and statistical verification under group quotas"
+message: "Cite the version-specific archived release and identify the analysis used."
+title: "Joint portfolio revision and statistical verification under group quotas and heterogeneous acquisition costs"
 type: software
+version: "4.0.0"
 url: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 authors:
   - family-names: "Bengöz"
@@ -12,10 +13,10 @@ authors:
     orcid: "https://orcid.org/0000-0002-3373-8306"
 repository-code: "https://github.com/ahmetbengoz/AICW-NASA-TechPort-Portfolio"
 license: MIT
+abstract: "Replication software for quota transfers, project substitution and finite-population verification under heterogeneous acquisition, setup and cancellation costs. Includes exact structural and Pareto recursions, archive-scale candidate policies, full-space certificates and independent numerical checks. Retrospective replays and public audit evidence support scenario analysis, not claims of prospective municipal deployment."
 keywords:
-  - project selection
-  - resource allocation
-  - stratified sampling
+  - portfolio revision
+  - resource reallocation
   - information acquisition
-  - participatory budgeting
-  - sampling without replacement
+  - finite-population verification
+  - Pareto dynamic programming

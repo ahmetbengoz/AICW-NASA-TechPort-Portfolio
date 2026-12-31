@@ -1,4 +1,12 @@
-# Cost-aware portfolio revision and statistical verification under group quotas
+# Joint portfolio revision and statistical verification under group quotas and heterogeneous acquisition costs
+
+**Version 4.0.0 — release preparation.** See [final replication instructions](joint/global/FINAL_REPLICATION.md) and [release manifest](joint/global/RELEASE_V4.md). The final scientific source snapshot is commit `268b4bdb7854477fe7d078f6a4be523eebe8ea99`.
+
+The study couples quota transfers, substitutions and stratified information acquisition with completion fallback under heterogeneous retrieval, setup and cancellation costs. Exact recursions and independent checks support the mathematical model; archive-scale incumbents are certified only where the full-space bounds close. The final matched ledger contains 23,520 policy replays and 1,680 planning certificates, of which 538 close. These are repeated retrospective experiments, not independent field deployments. The public audit data anchor cost scenarios, not observed municipal fees.
+
+The public replication companion `joint/global/ORD_Replication_v4.0.0.zip` must be committed with the SHA-256 specified in the release manifest before publishing the tag, so that the Zenodo source archive includes the preserved result ledgers and original public audit inputs. No version DOI is asserted before the archival service assigns one.
+
+## Earlier common-price experiments
 
 [Joint design: code, data instructions and checks](joint/README.md) · [Policy comparison](joint/policies.csv) · [Transfer limits](joint/limits.csv) · [Edition results](joint/editions.csv)
 

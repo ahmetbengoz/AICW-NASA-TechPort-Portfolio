@@ -1,4 +1,15 @@
-# Version 3 archival release
+# Archival releases
+
+## Version 4.0.0 — prepared, not yet published
+
+- Tag: `v4.0.0` (create only after the public replication companion is committed and its hash verified).
+- Title: Joint portfolio revision and statistical verification under group quotas and heterogeneous acquisition costs
+- Scientific source: `268b4bdb7854477fe7d078f6a4be523eebe8ea99`.
+- Public companion and SHA-256: see [release manifest](joint/global/RELEASE_V4.md).
+- Creators: Ahmet Bengöz and Cevriye Temel Gencer, as in CITATION.cff.
+- Use the newly minted version DOI after the release has been archived. Earlier DOIs are not identifiers for this scientific revision.
+- The Zenodo GitHub integration archives the tagged repository. Do not rely on extra GitHub release assets or time-limited Actions artifacts to preserve the scientific ledgers.
+- Do not publish the manuscript, private correspondence or the author-only submission package as release assets.
 
 ## Version 3.0.1 patch release
 
